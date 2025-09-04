@@ -1,0 +1,10 @@
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Debug\J2 Email To Users.exe
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Debug\J2 Email To Users.pdb
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Debug\J2 Email To Users.xml
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Debug\ResolveAssemblyReference.cache
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Debug\WindowsApplication2.Form1.resources
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Debug\WindowsApplication2.Resources.resources
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Debug\J2 Email To Users.vbproj.GenerateResource.Cache
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Debug\J2 Email To Users.exe
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Debug\J2 Email To Users.xml
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Debug\J2 Email To Users.pdb

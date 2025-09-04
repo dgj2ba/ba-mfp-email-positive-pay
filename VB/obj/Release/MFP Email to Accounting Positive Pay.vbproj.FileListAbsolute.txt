@@ -1,0 +1,49 @@
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.exe
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.pdb
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.xml
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP_Email_To_Users.Form1.resources
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP_Email_To_Users.Resources.resources
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.GenerateResource.Cache
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.exe
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.xml
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.pdb
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.exe
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.pdb
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.xml
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP_Email_To_Users.Form1.resources
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP_Email_To_Users.Resources.resources
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.GenerateResource.cache
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.CoreCompileInputs.cache
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.exe
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.xml
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.pdb
+C:\Temp\CS_Exclude\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.exe.config
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.exe.config
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.CoreCompileInputs.cache
+h:\personal\todd.wall\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.AssemblyReference.cache
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.exe.config
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.exe
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.pdb
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.xml
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.AssemblyReference.cache
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP_Email_To_Users.Form1.resources
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP_Email_To_Users.Resources.resources
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.GenerateResource.cache
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.CoreCompileInputs.cache
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.exe
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.xml
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.pdb
+Y:\workspace\projects\VBPrograms\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.exe.config
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.exe.config
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.exe
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.pdb
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\bin\Release\MFP Email To Users.xml
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.AssemblyReference.cache
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.exe.config
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP_Email_To_Users.Form1.resources
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP_Email_To_Users.Resources.resources
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.GenerateResource.cache
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email to Accounting Positive Pay.vbproj.CoreCompileInputs.cache
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.exe
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.xml
+O:\workspace\dotnet\MFP Email to Accounting Positive Pay\MFP Email to Accounting Positive Pay\obj\Release\MFP Email To Users.pdb

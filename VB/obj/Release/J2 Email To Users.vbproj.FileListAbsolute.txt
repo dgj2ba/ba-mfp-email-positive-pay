@@ -1,0 +1,19 @@
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Release\J2 Email To Users.exe
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Release\J2 Email To Users.pdb
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Release\J2 Email To Users.xml
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\ResolveAssemblyReference.cache
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\WindowsApplication2.Form1.resources
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\WindowsApplication2.Resources.resources
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\J2 Email To Users.vbproj.GenerateResource.Cache
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\J2 Email To Users.exe
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\J2 Email To Users.xml
+C:\MyFiles\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\J2 Email To Users.pdb
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\J2 Email To Users.exe
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\J2 Email To Users.xml
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\J2 Email To Users.pdb
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Release\J2 Email To Users.exe
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Release\J2 Email To Users.pdb
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\bin\Release\J2 Email To Users.xml
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\WindowsApplication2.Form1.resources
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\WindowsApplication2.Resources.resources
+H:\PERSONAL\todd.wall\VBPrograms\J2 Email To Users\J2 Email To Users\obj\Release\J2 Email To Users.vbproj.GenerateResource.Cache
